@@ -68,7 +68,7 @@ A robotic arm is a type of mechanical arm, usually programmable, with similar fu
 https://create.arduino.cc/projecthub/eben-kouao/diy-arduino-robot-arm-controlled-by-hand-gestures-6525e7
 
 ### 4.	Arduino based Hand Gesture Control of Your Computer
-In this project, a simple Arduino based hand gesture control where you can control few functions of your web browser like switching between tabs, scrolling up and down in web pages, shift between tasks (applications), play or pause a video and increase or decrease the volume (in VLC Player) with the help of hand gestures.
+Simple Arduino based hand gesture control where you can control few functions of your web browser like switching between tabs, scrolling up and down in web pages, shift between tasks (applications), play or pause a video and increase or decrease the volume (in VLC Player) with the help of hand gestures.
 
 https://www.electronicshub.org/arduino-based-hand-gesture-control-computer/
 
