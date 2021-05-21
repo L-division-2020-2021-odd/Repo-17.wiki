@@ -14,24 +14,36 @@
 ### Arduino Uno- 
 Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz ceramic resonator (CSTCE16M0V53-R0), a USB connection, a power jack, an ICSP header and a reset button.
 
+![Arduino](https://www.electrokit.com/uploads/productimage/12200/12200026.jpg)
 ### Accelerometer
 By measuring the amount of acceleration due to gravity, an accelerometer can figure out the angle it is tilted at with respect to the earth.ADXL335 is 3 axis accelerometer with on board voltage regulator IC and signal conditioned Analog voltage output. 
+
+![Accelerometer](https://5.imimg.com/data5/WH/XQ/GLADMIN-23108818/gy-521-mpu6050-accelerometer-and-gyroscope-sensor-500x500.png)
 
 ### 433 MHz RF transmitter
 The 433 MHz RF transmitter and receiver module is a pair of small RF (i.e. radio-frequency) electronic modules used to send and receive radio signals between any two devices. The transmitter module sends the data from the transmitter end and the Receiver module receives that data at the receiver's end.
 
+![Transmitter](https://www.electrokit.com/uploads/productimage/41004/41004048-768x576.jpg)
+
 ### Breadboard
-A breadboard is a solderless device for temporary prototype with electronics and test circuit designs.
-For receiver and robot-
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. To assemble the electronic components breadboard is used.
+
+![Breadboard](https://www.electrokit.com/uploads/productimage/41003/41003658-1-1-768x576.jpg)
 
 ### L293D motor driver IC
 The L293D IC receives signals from the microprocessor and transmits the relative signal to the motors. It has two voltage pins, one of which is used to draw current for the working of the L293D and the other is used to apply voltage to the motors.
 
+![Motor driver IC](https://www.electrokit.com/uploads/productimage/40354/40354205.jpg)
+
 ### Chassis and wheels
 chassis contains the body of bot. Wheeled robots are generally simple and cheap mechanisms.
 
+![Chassis and Wheels](https://atlas-content-cdn.pixelsquid.com/stock-images/suv-chassis-frame-L63EML1-600.jpg)
+
 ### DC motors
- DC motor converts direct current electrical energy into mechanical energy. ... At the most basic level, DC motors work well in robotics because they allow the robot to be battery powered, which offers great advantages for a variety of robotic applications, particularly mobile and collaborative robots.
+ DC motor converts direct current electrical energy into mechanical energy. At the most basic level, DC motors work well in robotics because they allow the robot to be battery powered, which offers great advantages for a variety of robotic applications, particularly mobile and collaborative robots.
+
+![DC motor](https://www.electrokit.com/uploads/productimage/41018/WG25R-40K-800x800-1-600x600.jpg)
 
 ### JUMPER WIRES
 Jump wires are used for making connections between items on your breadboard and your Arduino's header pins.
@@ -50,6 +62,8 @@ These robots are used in medical applications for the purpose of surgery
 These robotics are used in the construction field
 These robotics are used in industries to control trolley and lift.
 
+![Hand gesture control bot](https://hackster.imgix.net/uploads/attachments/1157123/_oUtHfdqFcv.blob?auto=compress%2Cformat&w=600&h=450&fit=min)
+
 https://www.elprocus.com/accelerometer-based-gesture-control-robot/
 
 ### 2.	Arduino Based Gesture Controlled Car
@@ -60,15 +74,21 @@ Hand Gestures controlled robots can be used by Physically challenged in wheelcha
 Hand Gesture controlled industrial grade robotic arms can be developed.
 These robots can also be used on construction Fields and civil works.
 
+![Arduino](http://blog.arduino.cc/wp-content/uploads/2014/10/handgesture-robot.jpg.jpg)
+
 https://create.arduino.cc/projecthub/Varun2905/gesture-controlled-car-60d084
  
 ### 3. DIY Arduino Robot Arm – Controlled by Hand Gestures
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand.
 
+![DIY Robotic arm bot](https://images-na.ssl-images-amazon.com/images/I/71HeHNLF%2BXL._SX355_.jpg)
+
 https://create.arduino.cc/projecthub/eben-kouao/diy-arduino-robot-arm-controlled-by-hand-gestures-6525e7
 
 ### 4.	Arduino based Hand Gesture Control of Your Computer
 Simple Arduino based hand gesture control where you can control few functions of your web browser like switching between tabs, scrolling up and down in web pages, shift between tasks (applications), play or pause a video and increase or decrease the volume (in VLC Player) with the help of hand gestures.
+
+![Hand Gesture Control of Computer](https://i.pinimg.com/564x/d2/94/29/d294293fd7b46329ede693dc163483b3.jpg)
 
 https://www.electronicshub.org/arduino-based-hand-gesture-control-computer/
 
