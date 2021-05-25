@@ -1,4 +1,6 @@
 
+***
+
 |SI NO| QUESTIONS | ANSWERS |OBJECTIVE/CONSTRAINTS/FUNCTIONS|
 |-----|-----------|---------|-------------------------------|
 |1.|What kind of bot should be?	|Semi-automatic and portable| OBJECTIVE|
@@ -11,4 +13,8 @@
 |8.|How long the bot should work once it started?|Less than hour| CONSTRAINT|
 |9.|How do you wish to clean floor using bot?| Movement of cleaning cloth| FUNCTION|
 |10.|Any feature regarding cleaning agent?|Bot should have container to store the cleaning agent.| FUNCTION|
-|11.|Any other feature for container?|It should intimate once the water level is less than 10%| FUNCTION|
+|11.|Feature u expect from the container?|should supply cleaning agent for cleaning| FUNCTION|
+
+***
+#  PROBLEM DEFINITION
+##  Design semi-automatic, portable hand gesture control robot expecting to do the work as fast as possible. A robot structure is car designed with 4 wheels, budget less than Rs.5000 with feature of cleaning the floor. The robot should work for atleast half hour. The robot should be able to clean the floor, have container storage for cleaning agent which supplies the cleaning agent to the movement of cleaning material.
