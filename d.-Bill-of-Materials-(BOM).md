@@ -1,4 +1,4 @@
-3. Sub system wise BOM (Bill Of Materials)
+ # Sub system wise BOM (Bill Of Materials)
 ## A. MOVEMENT OF MOP
 |SI.NO|PART NAME|MATERIAL WITH WHICH PART IS MADE |SPECIFICATION|QUANTITY REQUIRED|
 |-----|---------|---------------------------------|-------------|-----------------|
