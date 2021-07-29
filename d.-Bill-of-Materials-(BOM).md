@@ -42,7 +42,7 @@
 |2|USB Cable|-|-|1|
 |3|Motor Driver|-|L298N|1|
 
-# ## BILL OF MATERIALS OF ENTIRE SYSTEM
+#  BILL OF MATERIALS OF ENTIRE SYSTEM
 |SI.NO|PART NAME|MATERIAL WITH WHICH PART IS MADE |SPECIFICATION|QUANTITY REQUIRED|
 |-----|---------|---------------------------------|-------------|-----------------|
 |1|Water tank|Plastic|20mm diameter,1/2 LITRE|1|
